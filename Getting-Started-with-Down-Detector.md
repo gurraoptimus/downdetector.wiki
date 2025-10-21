@@ -1,5 +1,3 @@
-# Getting Started with Down Detector
-
 ## 📋 Prerequisites
 
 Before installing Down Detector, ensure you have:
