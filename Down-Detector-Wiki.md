@@ -1,5 +1,3 @@
-# Down Detector Wiki
-
 Welcome to the comprehensive documentation for Down Detector - a real-time website monitoring application.
 
 ## 📚 Documentation Overview
